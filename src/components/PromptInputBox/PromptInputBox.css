@@ -1,0 +1,13 @@
+.prompt-input {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-color: #1b1c1d;
+  color: white;
+  outline: none;
+  width: 100%;
+}
+
+.prompt-input::placeholder {
+  color: #bdc1b0;
+}

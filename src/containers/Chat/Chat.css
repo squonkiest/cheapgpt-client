@@ -1,0 +1,23 @@
+.chat-container {
+  background-color: #1b1c1d;
+  display: grid;
+  flex-grow: 1;
+  height: 3000px;
+  width: 100%;
+}
+
+.prompt-box {
+  display: flex;
+  position: fixed;
+  justify-self: center;
+  bottom: 0;
+  background-color: #1b1c1d;
+  border: solid 1px #4a5050;
+  border-radius: 24px;
+  margin-bottom: 48px;
+  padding: 10px;
+  z-index: 10;
+  min-height: 50px;
+  max-width: 760px;
+  width: 100%;
+}
